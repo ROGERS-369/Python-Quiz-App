@@ -1,0 +1,77 @@
+[
+    {
+        "question": "What keyword do you use to define a function in Python?",
+        "options": [("func", "A"), ("def", "B"), ("define", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "What does len('Kampala') return?",
+        "options": [("6", "A"), ("8", "B"), ("7", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "Which of these correctly converts the string '42' to an integer?",
+        "options": [("integer('42')", "A"), ("int('42')", "B"), ("number('42')", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "What does print(type(3.14)) output?",
+        "options": [("<class 'int'>", "A"), ("<class 'float'>", "B"), ("<class 'str'>", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "Which operator gives the remainder of a division?",
+        "options": [("/", "A"), ("//", "B"), ("%", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "Which Tkinter method places a widget on the window?",
+        "options": [("show()", "A"), ("pack()", "B"), ("display()", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "What does root.mainloop() do?",
+        "options": [("Loops through all widgets", "A"), ("Runs a loop", "B"), ("Opens the window and waits for events", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "How do you read text from an Entry widget called name_entry?",
+        "options": [("name_entry.read()", "A"), ("name_entry.value()", "B"), ("name_entry.get()", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "What does command=greet do in a Button?",
+        "options": [("Calls greet immediately", "A"), ("Links button to function", "B"), ("Imports greet", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "Which layout manager places widgets in rows and columns?",
+        "options": [("pack()", "A"), ("grid()", "B"), ("place()", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "What is the output of: x = 10; print(x > 5 and x < 20)?",
+        "options": [("False", "A"), ("Error", "B"), ("True", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "How do you clear text from an Entry widget?",
+        "options": [("entry.clear()", "A"), ("entry.delete(0, tk.END)", "B"), ("entry.reset()", "C")],
+        "correct_answer": "B"
+    },
+    {
+        "question": "What does round(3.14159, 2) return?",
+        "options": [("3.14", "A"), ("3.1", "B"), ("3.15", "C")],
+        "correct_answer": "A"
+    },
+    {
+        "question": "Which Python keyword exits a function?",
+        "options": [("stop", "A"), ("exit", "B"), ("return", "C")],
+        "correct_answer": "C"
+    },
+    {
+        "question": "How do you format a string with variable name?",
+        "options": [("f'{name}'", "A"), ("'Hello {name}'", "B"), ("Both A and B", "C")],
+        "correct_answer": "C"
+    }
+]
